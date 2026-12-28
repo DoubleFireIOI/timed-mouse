@@ -10,8 +10,8 @@ GitHub 仓库：<https://github.com/DoubleFireIOI/timed-mouse>
 
 ## 直接使用
 
-- 便携版：[下载虚拟定时鼠标.exe](https://github.com/DoubleFireIOI/timed-mouse/releases/download/v1.1.0/%E8%99%9A%E6%8B%9F%E5%AE%9A%E6%97%B6%E9%BC%A0%E6%A0%87.exe)
-- 压缩包：[虚拟定时鼠标-v1.1.0-win-x64.zip](https://github.com/DoubleFireIOI/timed-mouse/releases/download/v1.1.0/%E8%99%9A%E6%8B%9F%E5%AE%9A%E6%97%B6%E9%BC%A0%E6%A0%87-v1.1.0-win-x64.zip)
+- 便携版：[TimedMouse-v1.1.0-win-x64.exe](https://github.com/DoubleFireIOI/timed-mouse/releases/download/v1.1.0/TimedMouse-v1.1.0-win-x64.exe)（下载后即可直接运行）
+- 压缩包：[TimedMouse-v1.1.0-win-x64.zip](https://github.com/DoubleFireIOI/timed-mouse/releases/download/v1.1.0/TimedMouse-v1.1.0-win-x64.zip)（内含 `虚拟定时鼠标.exe` 与中文使用说明；Release 附件采用 ASCII 文件名）
 - 发布页：[GitHub Releases](https://github.com/DoubleFireIOI/timed-mouse/releases)
 - 校验值：[SHA256SUMS.txt](https://github.com/DoubleFireIOI/timed-mouse/releases/download/v1.1.0/SHA256SUMS.txt)
 - 系统要求：Windows 10（1809 及以上）/ Windows 11，64 位。
