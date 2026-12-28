@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pdb
+*.tmp
+
+# Local release artifacts (published as GitHub Release assets instead)
+dist/
+docs/release-build-output.txt
